@@ -64,5 +64,161 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AiPrise is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://aiprise.com/
+AiPrise is a global compliance platform offering end‑to‑end KYB, KYC, AML and sanctions screening through AI‑driven agents. It provides a single API that aggregates data from over 500 registries and 3,000 watchlists across 200+ countries, enabling businesses to verify corporate entities, individuals and websites quickly and securely. The service combines traditional compliance checks with machine‑learning models to detect risk, streamline onboarding and maintain regulatory adherence for fintech, SaaS and enterprise customers.
+
+**Areas:** Company · Compliance · KYB · KYC · AML
+
+## AiPrise on APIs.io
+
+Everything profiled for AiPrise is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/aiprise/](https://apis.io/providers/aiprise/)** — or go straight to one of the APIs or properties below.
+
+### APIs (19)
+
+- [AiPrise AML Monitoring API](https://apis.io/apis/aiprise/aiprise-aml-monitoring-api/) — AML monitoring and custom AML data analysis.
+- [AiPrise Business Verification Enhanced (KYB Enhanced) API](https://apis.io/apis/aiprise/aiprise-business-verification-enhanced-kyb-enhanced-api/) — The Business Verification Enhanced (KYB Enhanced) API from AiPrise, for business verification enhanced (kyb enhanced).
+- [AiPrise Data (Business) API](https://apis.io/apis/aiprise/aiprise-data-business-api/) — The Data (Business) API from AiPrise, for data (business).
+- [AiPrise Donor API](https://apis.io/apis/aiprise/aiprise-donor-api/) — Share verified records with a Recipient and track what you have shared. See the Token Sharing guide in the Product Guide for how sharing works.
+- [AiPrise KYB > Document Management API](https://apis.io/apis/aiprise/aiprise-kyb-document-management-api/) — Manage business documents. Requires a business_profile_id.
+- [AiPrise KYB > Profile Management API](https://apis.io/apis/aiprise/aiprise-kyb-profile-management-api/) — Create and manage business profiles.
+- [AiPrise KYB > Quick Start API](https://apis.io/apis/aiprise/aiprise-kyb-quick-start-api/) — One-shot business verification. No profile needed.
+- [AiPrise KYB > Related Entities V1 API](https://apis.io/apis/aiprise/aiprise-kyb-related-entities-v1-api/) — Legacy officer and related company endpoints. New integrations should use V2.
+- [AiPrise KYB > Related Entities V2 (Recommended) API](https://apis.io/apis/aiprise/aiprise-kyb-related-entities-v2-recommended-api/) — Manage related persons and companies. All new integrations should use V2. To verify V2 related entities, use run_verification_for_business_profile_id (KYB >…
+- [AiPrise KYB > Verification of Related Entities (V1) API](https://apis.io/apis/aiprise/aiprise-kyb-verification-of-related-entities-v1-api/) — Run verification on V1 business officers and related companies.
+- [AiPrise KYB > Verification (Profile-Based) API](https://apis.io/apis/aiprise/aiprise-kyb-verification-profile-based-api/) — Run verification against a business profile.
+- [AiPrise KYC > Document Management API](https://apis.io/apis/aiprise/aiprise-kyc-document-management-api/) — Manage user documents. Requires a user_profile_id.
+- [AiPrise KYC > Profile Management API](https://apis.io/apis/aiprise/aiprise-kyc-profile-management-api/) — Create and manage user profiles.
+- [AiPrise KYC > Quick Start API](https://apis.io/apis/aiprise/aiprise-kyc-quick-start-api/) — One-shot user verification. No profile needed. Get User Verification URL may create a profile depending on template configuration.
+- [AiPrise KYC > Verification (Profile-Based) API](https://apis.io/apis/aiprise/aiprise-kyc-verification-profile-based-api/) — Run verification against a user profile.
+- [AiPrise Recipient API](https://apis.io/apis/aiprise/aiprise-recipient-api/) — Find, preview and import tokens shared with you. See the Token Sharing guide in the Product Guide for how sharing works.
+- [AiPrise SDK API](https://apis.io/apis/aiprise/aiprise-sdk-api/) — Backend endpoints supporting the onboarding SDK. Your server calls these with your API key; the SDK itself never does, and never sees the key.
+- [AiPrise Ticket Management API](https://apis.io/apis/aiprise/aiprise-ticket-management-api/) — Endpoints for review tickets on cases and profiles. Requires ticket management to be enabled for your company.
+- [AiPrise Utilities API](https://apis.io/apis/aiprise/aiprise-utilities-api/) — Health checks, registry check listings, and PDF generation.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Aiprise Webhooks](https://apis.io/asyncapis/aiprise/aiprise-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [AiPrise Agentic Access](https://apis.io/agentic-access/aiprise/aiprise-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AiPriseBusinessVerificationResponseV2](https://apis.io/schemas/aiprise/aiprise-ai-prise-business-verification-response-v2/)
+- [BusinessVerificationUrlRequest](https://apis.io/schemas/aiprise/aiprise-business-verification-url-request/)
+- [CustomAMLRequest](https://apis.io/schemas/aiprise/aiprise-custom-amlrequest/)
+- [UpdateRelatedCompanyRequestSchema](https://apis.io/schemas/aiprise/aiprise-update-related-company-request-schema/)
+- [UserVerificationResponseV2](https://apis.io/schemas/aiprise/aiprise-user-verification-response-v2/)
+- [UserVerificationUrlRequest](https://apis.io/schemas/aiprise/aiprise-user-verification-url-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aiprise Context](https://apis.io/jsonld/aiprise/aiprise-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AiPrise API Rules](https://apis.io/rules/aiprise/aiprise-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AiPrise Authentication](https://apis.io/security/aiprise/aiprise-authentication/)
+- [AiPrise Domain Security](https://apis.io/security/aiprise/aiprise-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [AiPrise Rate Limits](https://apis.io/rate-limits/aiprise/aiprise-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://aiprise.com/)
+- [Documentation](https://docs.aiprise.com/)
+- [Getting started](https://docs.aiprise.com/reference/get_verify-get-onboarding-sdk-token-session-id)
+- [API reference](https://docs.aiprise.com/reference)
+- [Sign up](https://www.aiprise.com/blog/register-business-illinois-guide)
+- [Support](https://support.aiprise.com/)
+- [Changelog](https://docs.aiprise.com/changelog)
+- [Blog](https://www.aiprise.com/blog)
+- [Trust centre](https://trust.aiprise.com/)
+- [Terms of service](https://www.aiprise.com/terms-and-conditions)
+- [Privacy policy](https://www.aiprise.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 62.5** — strong · rubric 0.32.0 · scored 2026-12-07
+
+| Facet | Score |
+|---|---|
+| Discoverability | 80.4 |
+| Contract quality | 68.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 47.1 |
+| Developer ergonomics | 68.3 |
+| Access clarity | 34.0 |
+
+**Agent readiness 46.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+
+**Regulatory alignment 23.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aiprise/](https://apis.io/providers/aiprise/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for AiPrise: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/aiprise/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
